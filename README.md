@@ -79,4 +79,4 @@ Two laptops, one cable, no router. The HP is a disposable agent sandbox with key
 <img src="hd-contact.svg" alt="Contact" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Anish--132-100d1f?style=for-the-badge&logo=github&logoColor=9d7bff)](https://github.com/Anish-132)
-[![Email](https://img.shields.io/badge/Email-YOUR__EMAIL-100d1f?style=for-the-badge&logo=gmail&logoColor=ff4fd8)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-Poudelanish051@gmail.com-100d1f?style=for-the-badge&logo=gmail&logoColor=ff4fd8)](mailto:Poudelanish051@gmail.com)
