@@ -1,50 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="900" height="306" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="In memory of the HP 15 Notebook: its screen shows a disk error and goes dark, a candle is lit, and the ASUS keeps running">
 <style>
-.m{font-family:ui-monospace,'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace} .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif} .fb{transform-box:fill-box}
+.m{font-family:ui-monospace,'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace} .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+.gf{animation:gf 18s linear infinite} @keyframes gf{0%{opacity:0}2%,94%{opacity:1}98%,100%{opacity:0}}
+.alive{animation:al 18s linear infinite} @keyframes al{0%,39%{opacity:1}41%,100%{opacity:0}}
+.dead{animation:de 18s linear infinite} @keyframes de{0%,39%{opacity:0}41%,100%{opacity:1}}
+.lg{animation:lg 18s linear infinite} @keyframes lg{0%,35%{opacity:1}36%,100%{opacity:0}}
+.err{opacity:0;animation:er 18s linear infinite} @keyframes er{0%,35%{opacity:0;transform:translateX(0)}36%{opacity:1;transform:translateX(-2px)}37%{transform:translateX(2px)}38%{transform:translateX(-1px)}39%,40%{opacity:1;transform:translateX(0)}41%,100%{opacity:0}}
+.crt{opacity:0;transform-box:fill-box;transform-origin:50% 50%;animation:crt 18s ease-in infinite} @keyframes crt{0%,40%{opacity:0;transform:scaleY(1)}40.5%{opacity:.9;transform:scaleY(1)}43%{opacity:.9;transform:scaleY(.03)}45%,100%{opacity:0;transform:scaleY(.03)}}
+.hb{animation:hb 1.3s linear infinite} @keyframes hb{from{transform:translateX(0)}to{transform:translateX(-75px)}}
+.hg{animation:hg 6s linear infinite} @keyframes hg{from{transform:translateX(0)}to{transform:translateX(-75px)}}
+.dt{animation:dt 1.6s linear infinite} .dt2{animation-delay:-.8s} @keyframes dt{0%{transform:translateX(0);opacity:0}10%,85%{opacity:1}100%{transform:translateX(100px);opacity:0}}
+.bk{animation:bk 1s steps(1) infinite} @keyframes bk{50%{opacity:0}}
+.ig{animation:ig 18s linear infinite} @keyframes ig{0%,46%{opacity:0}50%,100%{opacity:1}}
+.ign{transform-box:fill-box;transform-origin:50% 100%;animation:ign 18s ease-out infinite} @keyframes ign{0%,47%{transform:scale(0)}52%,100%{transform:scale(1)}}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:fl .5s ease-in-out infinite alternate} @keyframes fl{from{transform:scale(1,1) rotate(-2deg)}to{transform:scale(.92,1.1) rotate(2deg)}}
+.gw{animation:gw 2.2s ease-in-out infinite alternate} @keyframes gw{from{opacity:.16}to{opacity:.34}}
+.em{animation:em 3.4s linear infinite} @keyframes em{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(9px,-58px);opacity:0}}
+.tw{animation:tw 3s ease-in-out infinite alternate} @keyframes tw{from{opacity:.15}to{opacity:.9}}
+.fp{animation:fp 2.4s ease-in-out infinite alternate} @keyframes fp{from{opacity:.4}to{opacity:1}}
+.ep{animation:ep 18s linear infinite} @keyframes ep{0%,80%{opacity:0}84%,100%{opacity:.6}}
+.su{opacity:0;animation:su 18s linear infinite} @keyframes su{0%,39%{opacity:1}41%,100%{opacity:0}}
+.sn{opacity:0;animation:sn 18s linear infinite} @keyframes sn{0%,40%{opacity:0}41%,79%{opacity:1}81%,100%{opacity:0}}
+.sm{animation:sm 18s linear infinite} @keyframes sm{0%,80%{opacity:0}82%,100%{opacity:1}}
+.l1,.l2,.l3,.l4,.l5,.l6{opacity:0}
+.l1{animation:l1 18s linear infinite} @keyframes l1{0%{opacity:0}1%,12%{opacity:1}13%,100%{opacity:0}}
+.l2{animation:l2 18s linear infinite} @keyframes l2{0%,13%{opacity:0}14%,25%{opacity:1}26%,100%{opacity:0}}
+.l3{animation:l3 18s linear infinite} @keyframes l3{0%,26%{opacity:0}27%,38%{opacity:1}39%,100%{opacity:0}}
+.l4{animation:l4 18s linear infinite} @keyframes l4{0%,42%{opacity:0}43%,55%{opacity:1}56%,100%{opacity:0}}
+.l5{animation:l5 18s linear infinite} @keyframes l5{0%,56%{opacity:0}57%,67%{opacity:1}68%,100%{opacity:0}}
+.l6{animation:l6 18s linear infinite} @keyframes l6{0%,68%{opacity:0}69%,79%{opacity:1}80%,100%{opacity:0}}
+.l7{animation:l7 18s linear infinite} @keyframes l7{0%,80%{opacity:0}81%,96%{opacity:1}98%,100%{opacity:0}}
+.sw{animation:sw 5s cubic-bezier(.6,0,.4,1) infinite} @keyframes sw{0%{transform:translateX(-200px)}100%{transform:translateX(900px)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-.ec{animation:ec .9s linear infinite} @keyframes ec{to{transform:translateX(-55px)}}
-.dim{opacity:0;animation:dm 12s infinite} @keyframes dm{0%,24%{opacity:0}28%,50%{opacity:.94}54%,100%{opacity:0}}
-.out1{opacity:0;animation:ou 12s infinite} .ok1{animation:ok 12s infinite}
-@keyframes ou{0%,24%{opacity:0}26%,53%{opacity:1}56%,100%{opacity:0}} @keyframes ok{0%,24%{opacity:1}26%,53%{opacity:0}56%,100%{opacity:1}}
-.cab{animation:cb 12s infinite} @keyframes cb{0%,24%{opacity:1}28%,58%{opacity:.1}64%,100%{opacity:1}}
-.pkt{opacity:0;animation:pk 12s infinite} @keyframes pk{0%,56%{opacity:0;transform:translateX(0)}57%{opacity:1;transform:translateX(0)}66%{opacity:1;transform:translateX(140px)}67%,100%{opacity:0;transform:translateX(140px)}}
-.wol{opacity:0;animation:wl 12s infinite} @keyframes wl{0%,55%{opacity:0}58%,66%{opacity:1}68%,100%{opacity:0}}
-.ledB{animation:lb 12s infinite} @keyframes lb{0%,24%{opacity:1}28%,52%{opacity:.12}58%,100%{opacity:1}}
-.ledA{animation:la 2.4s steps(2,jump-none) infinite} @keyframes la{50%{opacity:.3}}
-.ec1{animation:e1 12s infinite} @keyframes e1{0%,26%{opacity:1}28%,56%{opacity:0}58%,100%{opacity:1}}
-.flat{animation:fl 12s infinite} @keyframes fl{0%,26%{opacity:0}28%,56%{opacity:1}58%,100%{opacity:0}}
-.lg{opacity:0} .l4{opacity:1}
-.l1{animation:g1x 12s infinite} .l2{animation:g2x 12s infinite} .l3{animation:g3x 12s infinite} .l4{animation:g4x 12s infinite}
-@keyframes g1x{0%,23%{opacity:1}25%,100%{opacity:0}} @keyframes g2x{0%,23%{opacity:0}25%,40%{opacity:1}42%,100%{opacity:0}}
-@keyframes g3x{0%,40%{opacity:0}42%,56%{opacity:1}58%,100%{opacity:0}} @keyframes g4x{0%,56%{opacity:0}58%,100%{opacity:1}}
-.cur{animation:k 1s steps(1) infinite} @keyframes k{50%{opacity:0}}
-</style><defs>
-<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9d7bff"/><stop offset=".55" stop-color="#4d9dff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
-<radialGradient id="core"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#9d7bff"/><stop offset="1" stop-color="#4d9dff" stop-opacity="0"/></radialGradient>
-<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
-<linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#07060e"/><stop offset="1" stop-color="#07060e" stop-opacity="0"/></linearGradient>
-<linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#07060e"/><stop offset="1" stop-color="#07060e" stop-opacity="0"/></linearGradient>
+</style>
+<defs>
+<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#9d7bff" stop-opacity="0"/><stop offset=".5" stop-color="#4d9dff"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/></linearGradient>
+<linearGradient id="ls" x1="1" x2="0"><stop offset="0" stop-color="#ffd166" stop-opacity=".3"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></linearGradient>
+<filter id="gb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+<clipPath id="c1"><rect x="0" y="0" width="150" height="40"/></clipPath>
+<clipPath id="cl"><rect x="14" y="346" width="872" height="3"/></clipPath>
 </defs>
-<rect width="900" height="306" rx="14" fill="#07060e"/>
-<text x="30" y="34" class="m" font-size="12" fill="#8f89b8">lab.spec   (a power cut, replayed)</text><g class="cab"><path d="M 150 99 H 290" stroke="#4d9dff" stroke-width="3" opacity=".5"/>
-<circle r="3.5" fill="#ece9ff"><animateMotion dur="1.5s" repeatCount="indefinite" path="M150 99 H290"/></circle>
-<circle r="3.5" fill="#ece9ff"><animateMotion dur="1.5s" begin=".75s" repeatCount="indefinite" path="M290 99 H150"/></circle></g>
-<circle class="pkt" cx="150" cy="99" r="6" fill="#ffd36e"/>
-<rect x="40" y="64" width="110" height="70" rx="6" fill="#100d1f" stroke="#4d9dff" stroke-width="1.5"/><rect x="48" y="72" width="94" height="54" rx="2" fill="#07060e"/><path d="M 31 141 H 159" stroke="#4d9dff" stroke-width="3" stroke-linecap="round"/><text x="95" y="54" text-anchor="middle" class="m" font-size="12" fill="#4d9dff">ASUS</text><rect x="290" y="64" width="110" height="70" rx="6" fill="#100d1f" stroke="#ffd36e" stroke-width="1.5"/><rect x="298" y="72" width="94" height="54" rx="2" fill="#07060e"/><path d="M 281 141 H 409" stroke="#ffd36e" stroke-width="3" stroke-linecap="round"/><text x="345" y="54" text-anchor="middle" class="m" font-size="12" fill="#ffd36e">HP</text>
-<rect class="dim fb" x="298" y="72" width="94" height="54" rx="2" fill="#07060e"/>
-<circle cx="95" cy="156" r="3" fill="#4d9dff" class="ledA"/><circle class="ledB" cx="345" cy="156" r="3" fill="#ffd36e"/>
-<g class="m" font-size="11" text-anchor="middle">
-<text x="95" y="180" class="ok1" fill="#4d9dff">mains ok</text><text x="95" y="180" class="out1" fill="#ff4fd8">mains out</text>
-<text x="345" y="180" class="ok1" fill="#ffd36e">up</text><text x="345" y="180" class="out1" fill="#ff4fd8">down</text>
-<text x="220" y="94" class="wol" fill="#ece9ff" font-size="10">magic packet</text></g>
-<clipPath id="ce1"><rect x="40" y="206" width="110" height="36"/></clipPath><g clip-path="url(#ce1)"><g transform="translate(40,206)"><g class="ec"><path d="M0 18 H10 L14 18 L17 6 L22 30 L26 18 H40 L44 14 L48 18 H55 M55 18 H65 L69 18 L72 6 L77 30 L81 18 H95 L99 14 L103 18 H110 M110 18 H120 L124 18 L127 6 L132 30 L136 18 H150 L154 14 L158 18 H165 M165 18 H175 L179 18 L182 6 L187 30 L191 18 H205 L209 14 L213 18 H220" fill="none" stroke="#4d9dff" stroke-width="1.8" stroke-linejoin="round"/></g></g></g>
-<g class="ec1"><clipPath id="ce2"><rect x="290" y="206" width="110" height="36"/></clipPath><g clip-path="url(#ce2)"><g transform="translate(290,206)"><g class="ec"><path d="M0 18 H10 L14 18 L17 6 L22 30 L26 18 H40 L44 14 L48 18 H55 M55 18 H65 L69 18 L72 6 L77 30 L81 18 H95 L99 14 L103 18 H110 M110 18 H120 L124 18 L127 6 L132 30 L136 18 H150 L154 14 L158 18 H165 M165 18 H175 L179 18 L182 6 L187 30 L191 18 H205 L209 14 L213 18 H220" fill="none" stroke="#ffd36e" stroke-width="1.8" stroke-linejoin="round"/></g></g></g></g>
-<path class="flat" d="M290 224 H400" stroke="#ff4fd8" stroke-width="1.8" opacity="0"/>
-<g class="m" font-size="11">
-<text x="30" y="270" fill="#8f89b8">log</text>
-<text x="62" y="270" class="lg l1" fill="#ece9ff"><tspan fill="#4d9dff">ok  </tspan>mains ok, both nodes up</text>
-<text x="62" y="270" class="lg l2" fill="#ece9ff"><tspan fill="#ff4fd8">!!  </tspan>mains lost, HP shutting down in 25 s</text>
-<text x="62" y="270" class="lg l3" fill="#ece9ff"><tspan fill="#ffd36e">..  </tspan>flag written on the ASUS, waiting for power</text>
-<text x="62" y="270" class="lg l4" fill="#ece9ff"><tspan fill="#4d9dff">ok  </tspan>magic packet sent, HP is back<tspan class="cur" fill="#4d9dff"> ▌</tspan></text></g><line x1="470" y1="50" x2="470" y2="290" stroke="#2b2352"/><text x="500" y="62" class="s" font-size="18" font-weight="700" fill="#ece9ff">ASUS TUF</text><text x="500" y="84" class="s" font-size="13" fill="#4d9dff">daily driver</text><text x="500" y="110" class="m" font-size="11.5" fill="#8f89b8">Ryzen 7 8845H, RTX 3050 4 GB</text><text x="500" y="130" class="m" font-size="11.5" fill="#8f89b8">7.2 GB usable RAM, Windows</text><text x="500" y="150" class="m" font-size="11.5" fill="#8f89b8">runs Claude Code and heavy jobs</text><text x="500" y="198" class="s" font-size="18" font-weight="700" fill="#ece9ff">HP 15 Notebook</text><text x="500" y="220" class="s" font-size="13" fill="#ffd36e">agent sandbox, disposable on purpose</text><text x="500" y="246" class="m" font-size="11.5" fill="#8f89b8">i3, 4 GB, Linux Mint</text><text x="500" y="266" class="m" font-size="11.5" fill="#8f89b8">key-only SSH, no sudo</text><text x="500" y="286" class="m" font-size="11.5" fill="#8f89b8">failing HDD, every write stays small</text>
-<rect x=".5" y=".5" width="899" height="305" rx="13.5" fill="none" stroke="#2b2352"/>
+<rect width="900" height="360" rx="14" fill="#07060e"/>
+<g class="gf">
+<text x="30" y="34" class="m" font-size="12" fill="#8f89b8">lab.spec  (in memory of the HP)</text>
+<rect x="560" y="56" width="1" height="236" fill="#2b2352"/>
+
+<g class="dead">
+<circle class="tw" cx="248" cy="48" r="1.4" fill="#e9e4ff"/><circle class="tw" cx="300" cy="62" r="1" fill="#e9e4ff" style="animation-delay:-1s"/>
+<circle class="tw" cx="372" cy="42" r="1.2" fill="#e9e4ff" style="animation-delay:-2s"/><circle class="tw" cx="448" cy="52" r="1" fill="#e9e4ff" style="animation-delay:-.5s"/>
+<circle class="tw" cx="505" cy="46" r="1.4" fill="#e9e4ff" style="animation-delay:-1.6s"/><circle class="tw" cx="262" cy="200" r="1" fill="#e9e4ff" style="animation-delay:-2.4s"/>
+<circle class="tw" cx="296" cy="226" r="1.2" fill="#e9e4ff" style="animation-delay:-.8s"/><circle class="tw" cx="250" cy="240" r="1" fill="#e9e4ff" style="animation-delay:-1.8s"/>
+<circle class="tw" cx="490" cy="232" r="1" fill="#e9e4ff" style="animation-delay:-1.2s"/><circle class="tw" cx="545" cy="250" r="1.3" fill="#e9e4ff" style="animation-delay:-2.2s"/>
+<circle class="tw" cx="470" cy="270" r="1" fill="#e9e4ff" style="animation-delay:-.3s"/><circle class="tw" cx="320" cy="262" r="1.1" fill="#e9e4ff" style="animation-delay:-1.4s"/>
+</g>
+
+<text x="125" y="60" text-anchor="middle" class="m" font-size="11" fill="#4d9dff">ASUS</text>
+<rect x="50" y="70" width="150" height="100" rx="8" fill="#100d1f" stroke="#4d9dff" stroke-width="1.5"/>
+<rect x="62" y="82" width="126" height="76" rx="3" fill="#0b0916"/>
+<rect x="40" y="176" width="170" height="4" rx="2" fill="#4d9dff"/>
+<circle cx="125" cy="200" r="3" fill="#4d9dff"/>
+<text x="125" y="222" text-anchor="middle" class="m" font-size="11" fill="#4d9dff">mains ok</text>
+<g transform="translate(50,240)" clip-path="url(#c1)"><g class="hb"><path d="M0 20 H22 L27 20 L31 4 L37 36 L42 12 L46 20 H75 H97 L102 20 L106 4 L112 36 L117 12 L121 20 H150 H172 L177 20 L181 4 L187 36 L192 12 L196 20 H225" fill="none" stroke="#4d9dff" stroke-width="2" stroke-linejoin="round"/></g></g>
+
+<line x1="210" y1="124" x2="320" y2="124" stroke="#2b4a7a" stroke-width="2"/>
+<g class="alive"><circle class="dt" cx="215" cy="124" r="3" fill="#ffffff"/><circle class="dt dt2" cx="215" cy="124" r="3" fill="#ffffff"/></g>
+<g class="dead"><line x1="262" y1="124" x2="320" y2="124" stroke="#07060e" stroke-width="4"/><line x1="262" y1="124" x2="320" y2="124" stroke="#2b2352" stroke-width="2" stroke-dasharray="3 5"/></g>
+
+<text x="405" y="60" text-anchor="middle" class="m" font-size="11" fill="#f5c451">HP</text>
+<rect x="330" y="70" width="150" height="100" rx="8" fill="#100d1f" stroke="#f5c451" stroke-width="1.5"/>
+<rect x="342" y="82" width="126" height="76" rx="3" fill="#0b0916"/>
+<rect x="320" y="176" width="170" height="4" rx="2" fill="#f5c451"/>
+<g class="alive">
+<rect x="342" y="82" width="126" height="76" rx="3" fill="#f5c451" opacity=".06"/>
+<circle cx="405" cy="200" r="3" fill="#f5c451"/>
+<g transform="translate(330,240)" clip-path="url(#c1)"><g class="hb"><path d="M0 20 H22 L27 20 L31 4 L37 36 L42 12 L46 20 H75 H97 L102 20 L106 4 L112 36 L117 12 L121 20 H150 H172 L177 20 L181 4 L187 36 L192 12 L196 20 H225" fill="none" stroke="#f5c451" stroke-width="2" stroke-linejoin="round"/></g></g>
+</g>
+<g class="lg"><text x="352" y="106" class="m" font-size="11" fill="#f5c451">hp login:</text><text x="352" y="124" class="m" font-size="10" fill="#8f89b8">linux mint</text><rect class="bk" x="410" y="96" width="6" height="11" fill="#f5c451"/></g>
+<g class="err"><text x="350" y="108" class="m" font-size="10" fill="#ff4fd8">A disk read error</text><text x="350" y="122" class="m" font-size="10" fill="#ff4fd8">occurred</text><text x="350" y="142" class="m" font-size="9" fill="#8f89b8">press any key to restart</text></g>
+<rect class="crt" x="342" y="82" width="126" height="76" rx="3" fill="#f5c451"/>
+
+<g class="dead">
+<rect x="330" y="70" width="150" height="100" rx="8" fill="#100d1f" stroke="#4a3d1c" stroke-width="1.5"/>
+<rect x="342" y="82" width="126" height="76" rx="3" fill="#07060e"/>
+<rect x="320" y="176" width="170" height="4" rx="2" fill="#4a3d1c"/>
+<circle cx="405" cy="200" r="3" fill="#4a3d1c"/>
+<text class="ep m" x="405" y="124" text-anchor="middle" font-size="11" fill="#f5c451">rest easy</text>
+<g transform="translate(330,240)" clip-path="url(#c1)"><g class="hg" opacity=".2"><path d="M0 20 H22 L27 20 L31 4 L37 36 L42 12 L46 20 H75 H97 L102 20 L106 4 L112 36 L117 12 L121 20 H150 H172 L177 20 L181 4 L187 36 L192 12 L196 20 H225" fill="none" stroke="#f5c451" stroke-width="2" stroke-linejoin="round"/></g></g>
+<line class="fp" x1="330" y1="260" x2="480" y2="260" stroke="#6b5a2e" stroke-width="2"/>
+</g>
+
+<g class="ig">
+<rect class="gw" x="330" y="70" width="150" height="100" rx="8" fill="url(#ls)"/>
+<ellipse class="gw" cx="524" cy="184" rx="52" ry="8" fill="#ffd166"/>
+<circle class="gw" cx="524" cy="148" r="40" fill="#ffd166" filter="url(#gb)"/>
+<rect x="506" y="182" width="36" height="4" rx="2" fill="#8f89b8" opacity=".7"/>
+<rect x="514" y="146" width="20" height="38" rx="3" fill="#e9e4ff" opacity=".9"/>
+<line x1="524" y1="138" x2="524" y2="146" stroke="#8f89b8" stroke-width="1.5"/>
+<g class="ign"><g class="fl"><path d="M524 112 C517 124 516 133 524 140 C532 133 531 124 524 112 Z" fill="#ffd166"/><path d="M524 124 C521 130 521 134 524 138 C527 134 527 130 524 124 Z" fill="#ffffff"/></g></g>
+<circle class="em" cx="522" cy="110" r="1.6" fill="#ffd166"/><circle class="em" cx="527" cy="110" r="1.4" fill="#ffd166" style="animation-delay:-.7s"/>
+<circle class="em" cx="524" cy="110" r="1.2" fill="#ffd166" style="animation-delay:-1.4s"/><circle class="em" cx="520" cy="110" r="1.3" fill="#ffd166" style="animation-delay:-2.1s"/>
+<circle class="em" cx="529" cy="110" r="1.1" fill="#ffd166" style="animation-delay:-2.8s"/>
+</g>
+
+<text class="su m" x="405" y="222" text-anchor="middle" font-size="11" fill="#f5c451">up</text>
+<text class="sn m" x="405" y="222" text-anchor="middle" font-size="11" fill="#8f89b8">no signal</text>
+<text class="sm m" x="405" y="222" text-anchor="middle" font-size="11" fill="#f5c451">in memory</text>
+
+<text x="590" y="92" class="s" font-size="19" font-weight="800" fill="#ece9ff">ASUS TUF</text>
+<text x="590" y="114" class="s" font-size="13" fill="#4d9dff">daily driver</text>
+<text x="590" y="138" class="m" font-size="11" fill="#8f89b8">Ryzen 7 8845H, RTX 3050 4 GB</text>
+<text x="590" y="156" class="m" font-size="11" fill="#8f89b8">7.2 GB usable RAM, Windows</text>
+<text x="590" y="174" class="m" font-size="11" fill="#8f89b8">runs Claude Code and heavy jobs</text>
+<text x="590" y="222" class="s" font-size="19" font-weight="800" fill="#ece9ff">HP 15 Notebook</text>
+<rect x="752" y="206" width="84" height="20" rx="10" fill="none" stroke="#f5c451" stroke-width="1"/>
+<text x="794" y="220" text-anchor="middle" class="m" font-size="11" fill="#f5c451">in memory</text>
+<text x="590" y="244" class="s" font-size="13" fill="#f5c451">agent sandbox, disposable on purpose</text>
+<text x="590" y="268" class="m" font-size="11" fill="#8f89b8">i3, 4 GB, Linux Mint</text>
+<text x="590" y="286" class="m" font-size="11" fill="#8f89b8">key-only SSH, no sudo</text>
+<text x="590" y="304" class="m" font-size="11" fill="#8f89b8">its failing HDD finally gave out</text>
+
+<rect x="30" y="312" width="840" height="1" fill="#2b2352"/>
+<g class="l1"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#4d9dff">ok</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">hp booted, key-only SSH, no sudo</text></g>
+<g class="l2"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#4d9dff">ok</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">every write stays small</text></g>
+<g class="l3"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#4d9dff">ok</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">magic packet sent, HP is back</text></g>
+<g class="l4"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#ff4fd8">gone</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">the HDD finally gave out</text></g>
+<g class="l5"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#f5c451">warn</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">magic packet sent, no reply</text></g>
+<g class="l6"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#f5c451">rest</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">thanks for coming back every time</text></g>
+<g class="l7"><text x="30" y="338" class="m" font-size="13" fill="#8f89b8">log</text><text x="72" y="338" class="m" font-size="13" fill="#4d9dff">ok</text><text x="124" y="338" class="m" font-size="13" fill="#ece9ff">asus still here, cable still plugged in</text><rect class="bk" x="470" y="327" width="7" height="14" fill="#4d9dff"/></g>
+</g>
+<g clip-path="url(#cl)"><rect class="sw" x="0" y="346" width="200" height="3" fill="url(#sg)"/></g>
+<rect x=".5" y=".5" width="899" height="359" rx="13.5" fill="none" stroke="#2b2352"/>
 </svg>

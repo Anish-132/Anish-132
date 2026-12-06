@@ -25,6 +25,24 @@ A Windows optimizer that checks your hardware first, then only applies tweaks th
 
 </details>
 
+<img src="hd-claudebridged.svg" alt="ClaudeBridged" width="100%"/>
+
+Run Claude Code on free NVIDIA NIM and OpenRouter models, on Windows. One command, and you pick a permanent install or a temporary one that lives in a single folder. Click the card to open the repo.
+
+<a href="https://github.com/Anish-132/ClaudecodeBridged"><img src="claudebridged.svg" alt="ClaudeBridged: install permanently or run temporarily from one Desktop folder, with checked downloads" width="100%"/></a>
+
+<details>
+<summary><b>What ClaudeBridged actually does</b> (click to open)</summary>
+
+<br>
+
+- One command downloads the newest release and checks its SHA256 before running anything
+- Install mode is per Windows user with no admin rights and adds a `cc` command. Temporary mode installs nothing: one Desktop folder with its own key store, delete it to remove everything
+- Starts a local LiteLLM bridge on 127.0.0.1 for one session and stops it when Claude Code exits. Does not edit Claude Code's settings
+- Keys are typed hidden, tested against the provider before they are saved, and stored encrypted for the Windows user (DPAPI)
+- PowerShell and LiteLLM. MIT, unofficial, not made or endorsed by Anthropic: [Anish-132/ClaudecodeBridged](https://github.com/Anish-132/ClaudecodeBridged)
+
+</details>
 <img src="stats.svg" alt="Bars morphing from before to after: 2.85 GiB to 475 KB, 1 model to 21 combos, blind tweaks to 200+ gated" width="100%"/>
 
 <img src="hd-how.svg" alt="How I work" width="100%"/>
@@ -58,12 +76,12 @@ After an unattended Claude Code session reported its own fixes, I diffed it. Fil
 
 <img src="hd-lab.svg" alt="The lab" width="100%"/>
 
-Two laptops, one cable, no router. The HP is a disposable agent sandbox with key-only SSH and no sudo. Watch the pulse: when the power drops, the HP goes flat, then the ASUS wakes it back up.
+Two laptops, one cable, no router. The HP 15 Notebook was a disposable agent sandbox with key-only SSH and no sudo, and it came back from every power cut until its failing HDD finally gave out. This is a tribute to it. The ASUS is still here, and so is the cable.
 
-<img src="homelab.svg" alt="Live replay of a power cut: HP heartbeat flatlines, ASUS sends a Wake-on-LAN packet, HP comes back" width="100%"/>
+<img src="homelab.svg" alt="Tribute to the HP 15 Notebook: its heartbeat flatlines, a candle is lit, and the ASUS keeps running" width="100%"/>
 
 <details>
-<summary><b>The power-cut sequence, step by step</b></summary>
+<summary><b>How the HP came back from a power cut</b></summary>
 
 <br>
 

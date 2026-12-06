@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="ClaudeBridged: one command, then install permanently or run temporarily from one folder, with a checked download">
+<style>
+.m{font-family:ui-monospace,'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace} .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif} .fb{transform-box:fill-box}
+.gf{animation:gf 12s linear infinite} @keyframes gf{0%{opacity:0}1%,94%{opacity:1}98%,100%{opacity:0}}
+.cv{transform:scaleX(0);transform-origin:100% 50%;animation:cv 12s steps(50,end) infinite} @keyframes cv{0%,2%{transform:scaleX(1)}11%,100%{transform:scaleX(0)}}
+.cu{opacity:0;animation:cu 12s steps(50,end) infinite} @keyframes cu{0%,2%{transform:translateX(0);opacity:1}11%,13%{transform:translateX(450px);opacity:1}14%,100%{transform:translateX(450px);opacity:0}}
+.bk{animation:bk 1s steps(1) infinite} @keyframes bk{50%{opacity:0}}
+.p1{animation:p1 12s ease-out infinite} @keyframes p1{0%,11%{opacity:0;transform:translateY(10px)}15%,100%{opacity:1;transform:translateY(0)}}
+.p2{animation:p2 12s ease-out infinite} @keyframes p2{0%,13%{opacity:0;transform:translateY(10px)}17%,100%{opacity:1;transform:translateY(0)}}
+.s1{animation:s1 12s ease-out infinite} @keyframes s1{0%,5%{opacity:0;transform:translateY(8px)}9%,100%{opacity:1;transform:translateY(0)}}
+.s2{animation:s2 12s ease-out infinite} @keyframes s2{0%,7%{opacity:0;transform:translateY(8px)}11%,100%{opacity:1;transform:translateY(0)}}
+.s3{animation:s3 12s ease-out infinite} @keyframes s3{0%,9%{opacity:0;transform:translateY(8px)}13%,100%{opacity:1;transform:translateY(0)}}
+.bar{animation:bar 12s linear infinite} @keyframes bar{0%,15%{opacity:0}18%,100%{opacity:1}}
+.h1{opacity:0;animation:h1 12s linear infinite} @keyframes h1{0%,17%{opacity:0}19%,50%{opacity:1}53%,100%{opacity:0}}
+.h2{opacity:0;animation:h2 12s linear infinite} @keyframes h2{0%,55%{opacity:0}57%,90%{opacity:1}93%,100%{opacity:0}}
+.f1{transform-origin:0 50%;animation:f1 12s ease-in-out infinite} @keyframes f1{0%,18%{opacity:1;transform:scaleX(0)}40%{opacity:1;transform:scaleX(1)}52%{opacity:1;transform:scaleX(1)}54%,100%{opacity:0;transform:scaleX(1)}}
+.f2{opacity:0;transform-origin:0 50%;animation:f2 12s ease-in-out infinite} @keyframes f2{0%,55%{opacity:0;transform:scaleX(0)}56%{opacity:1;transform:scaleX(0)}78%{opacity:1;transform:scaleX(1)}92%,100%{opacity:1;transform:scaleX(1)}}
+.t1{opacity:0;animation:t1 12s linear infinite} @keyframes t1{0%,17%{opacity:0}18%,39%{opacity:1}40%,100%{opacity:0}}
+.t2{animation:t2 12s linear infinite} @keyframes t2{0%,40%{opacity:0}41%,53%{opacity:1}54%,100%{opacity:0}}
+.t3{opacity:0;animation:t3 12s linear infinite} @keyframes t3{0%,55%{opacity:0}56%,77%{opacity:1}78%,100%{opacity:0}}
+.t4{opacity:0;animation:t4 12s linear infinite} @keyframes t4{0%,78%{opacity:0}79%,93%{opacity:1}94%,100%{opacity:0}}
+.sw{animation:sw 5s cubic-bezier(.6,0,.4,1) infinite} @keyframes sw{0%{transform:translateX(-200px)}100%{transform:translateX(900px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#9d7bff" stop-opacity="0"/><stop offset=".5" stop-color="#4d9dff"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/></linearGradient>
+<filter id="gb" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+<clipPath id="cl"><rect x="14" y="330" width="872" height="3"/></clipPath>
+</defs>
+<rect width="900" height="340" rx="14" fill="#07060e"/>
+<g class="gf">
+<text x="30" y="34" class="m" font-size="12" fill="#8f89b8">windows powershell   (one command, two ways to use it)</text>
+<text x="30" y="68" class="m" font-size="15" fill="#9d7bff">&gt;</text>
+<text x="50" y="68" class="m" font-size="15" fill="#ece9ff" textLength="450" lengthAdjust="spacingAndGlyphs">irm .../ClaudecodeBridged/main/bootstrap.ps1 | iex</text>
+<rect class="cv fb" x="50" y="50" width="460" height="26" fill="#07060e"/>
+<g class="cu"><rect class="bk" x="50" y="54" width="9" height="16" fill="#4d9dff"/></g>
+
+<g class="p1">
+<rect x="30" y="92" width="410" height="124" rx="10" fill="#100d1f" stroke="#2b2352"/>
+<g class="h1"><rect x="30" y="92" width="410" height="124" rx="10" fill="#9d7bff" opacity=".35" filter="url(#gb)"/><rect x="30" y="92" width="410" height="124" rx="10" fill="#161030" stroke="#9d7bff" stroke-width="1.5"/></g>
+<rect x="50" y="92" width="370" height="3" fill="#9d7bff"/>
+<text x="50" y="128" class="s" font-size="19" font-weight="800" fill="#ece9ff">Install</text>
+<text x="420" y="124" text-anchor="end" class="m" font-size="13" fill="#9d7bff">[1]</text>
+<text x="50" y="154" class="s" font-size="13.5" fill="#8f89b8">permanent, for your Windows user</text>
+<text x="50" y="176" class="s" font-size="13.5" fill="#8f89b8">adds the cc command</text>
+<text x="50" y="198" class="s" font-size="13.5" fill="#8f89b8">no admin rights needed</text>
+</g>
+
+<g class="p2">
+<rect x="460" y="92" width="410" height="124" rx="10" fill="#100d1f" stroke="#2b2352"/>
+<g class="h2"><rect x="460" y="92" width="410" height="124" rx="10" fill="#ff4fd8" opacity=".3" filter="url(#gb)"/><rect x="460" y="92" width="410" height="124" rx="10" fill="#1d0f2c" stroke="#ff4fd8" stroke-width="1.5"/></g>
+<rect x="480" y="92" width="370" height="3" fill="#ff4fd8"/>
+<text x="480" y="128" class="s" font-size="19" font-weight="800" fill="#ece9ff">Temporary</text>
+<text x="850" y="124" text-anchor="end" class="m" font-size="13" fill="#ff4fd8">[2]</text>
+<text x="480" y="154" class="s" font-size="13.5" fill="#8f89b8">nothing installed</text>
+<text x="480" y="176" class="s" font-size="13.5" fill="#8f89b8">runs from one Desktop folder</text>
+<text x="480" y="198" class="s" font-size="13.5" fill="#8f89b8">delete the folder to remove everything</text>
+</g>
+
+<g class="bar">
+<rect x="30" y="236" width="840" height="8" rx="4" fill="#2b2352"/>
+<rect class="f1 fb" x="30" y="236" width="840" height="8" rx="4" fill="#9d7bff"/>
+<rect class="f2 fb" x="30" y="236" width="840" height="8" rx="4" fill="#ff4fd8"/>
+<text class="t1 m" x="30" y="264" font-size="12" fill="#8f89b8">downloading ClaudeBridged-0.1.0.zip   190 MB</text>
+<g class="t2"><path d="M30 258l4 4 8-9" fill="none" stroke="#3ddc84" stroke-width="2"/><text class="m" x="50" y="264" font-size="12" fill="#3ddc84">SHA256 matches. installing for your Windows user</text></g>
+<text class="t3 m" x="30" y="264" font-size="12" fill="#8f89b8">downloading ClaudeBridged-0.1.0.zip   190 MB</text>
+<g class="t4"><path d="M30 258l4 4 8-9" fill="none" stroke="#3ddc84" stroke-width="2"/><text class="m" x="50" y="264" font-size="12" fill="#3ddc84">SHA256 matches. running from Desktop\ClaudeBridged-Temporary</text></g>
+</g>
+
+<rect x="30" y="284" width="840" height="1" fill="#2b2352"/>
+<g class="s1"><text x="30" y="308" class="m" font-size="22" font-weight="700" fill="#ece9ff">SHA256</text><text x="30" y="326" class="s" font-size="12.5" fill="#8f89b8">every download is checked</text></g>
+<g class="s2"><text x="330" y="308" class="m" font-size="22" font-weight="700" fill="#ece9ff">4 models</text><text x="330" y="326" class="s" font-size="12.5" fill="#8f89b8">each passed a real selftest</text></g>
+<g class="s3"><text x="630" y="308" class="m" font-size="22" font-weight="700" fill="#ece9ff">2 providers</text><text x="630" y="326" class="s" font-size="12.5" fill="#8f89b8">NVIDIA NIM and OpenRouter</text></g>
+</g>
+<g clip-path="url(#cl)"><rect class="sw" x="0" y="330" width="200" height="3" fill="url(#sg)"/></g>
+<rect x=".5" y=".5" width="899" height="339" rx="13.5" fill="none" stroke="#2b2352"/>
+</svg>

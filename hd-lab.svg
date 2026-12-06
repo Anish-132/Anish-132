@@ -11,7 +11,7 @@
 <text x="32" y="41" class="s gl g1" font-size="28" font-weight="800" fill="#ff4fd8">The lab</text>
 <text x="32" y="41" class="s gl g2" font-size="28" font-weight="800" fill="#4d9dff">The lab</text>
 <text x="32" y="41" class="s" font-size="28" font-weight="800" fill="#ece9ff">The lab</text>
-<text x="894" y="40" text-anchor="end" class="m" font-size="12" fill="#8f89b8">// 2 laptops, 1 cable</text>
+<text x="894" y="40" text-anchor="end" class="m" font-size="12" fill="#8f89b8">// in memory of the HP</text>
 <rect x="6" y="52" width="888" height="1.5" fill="#2b2352"/>
 <g clip-path="url(#cl)"><rect class="sw" x="0" y="52" width="160" height="3" fill="url(#sg)"/></g>
 </svg>
